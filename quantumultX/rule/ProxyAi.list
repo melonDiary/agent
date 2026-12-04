@@ -1,5 +1,70 @@
-# claude
+# > ChatGPT
+host-suffix, chatgpt.com
+host-suffix, chat.com
+host-suffix, livekit.cloud
+host-suffix, oaistatic.com
+host-suffix, oaiusercontent.com
+host-suffix, openai.com
+host-suffix, sora.com
+host, api.statsig.com
+host, api-iam.intercom.io
+host, o33249.ingest.sentry.io
+host, openaiapi-site.azureedge.net
+host-keyword, openaiapi
+host-keyword, openaicom
+
+# > Claude
 host, claude.ai
 host-suffix, anthropic.com
 host-suffix, claude.com
 
+# > Microsoft Copilot
+host, copilot.microsoft.com
+host-suffix, sydney.bing.com
+# > GitHub Copilot
+host-suffix, githubcopilot.com
+
+# > Google
+# > > AI Studio
+host-suffix, generativeai.google
+host-suffix, makersuite.google.com
+host, aistudio.google.com
+host, alkalicore-pa.clients6.google.com
+host, alkalimakersuite-pa.clients6.google.com
+# > > Antigravity
+host, antigravity.google
+host, antigravity-unleash.goog
+# > > DeepMind
+host-suffix, deepmind.com
+host-suffix, deepmind.google
+# > > Gemini
+host-suffix, proactivebackend-pa.googleapis.com
+host-suffix, geller-pa.googleapis.com
+host-suffix, generativelanguage.googleapis.com
+host, ai.google.dev
+host, bard.google.com
+host, gemini.google.com
+# > > NotebookLM
+host-keyword, notebooklm.google
+# > > Search Labs
+host-keyword, labs.google
+
+# > Grok
+host-suffix, grok.com
+host-suffix, x.ai
+
+# > OpenRouter
+host-suffix, openrouter.ai
+
+# > Perplexity
+host-suffix, perplexity.ai
+host-suffix, pplx.ai
+host, pplx-res.cloudinary.com
+
+# === 与 QX 现有分流冲突，刻意不收录（源：Shadowrocket/Ruleset/AI.list）===
+# guzzoni.apple.com / smoot.apple.com / gspe1-ssl.ls.apple.com：
+#   QX siriAi.list 已按 Siri 语音(direct) 与 Apple 智能(proxy) 分开处理，此处收录会抢在前命中
+# apple-relay.apple.com / apple-relay.cloudflare.com / apple-relay.fastly-edge.com / cp4.cloudflare.com：
+#   同上，属 Apple 智能中继，归 siriAi.list 管辖
+# apps.mzstatic.com：属 App Store 元数据，归 Apple.list -> 苹果服务
+# www.bing.com：是 QX 的 network_check_url，走 AI 组会污染连通性测试
