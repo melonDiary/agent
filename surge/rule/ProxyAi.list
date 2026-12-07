@@ -1,0 +1,77 @@
+# NAME: ProxyAi
+# UPDATED: 2026-12-07 17:40:53
+# DESCRIPTION: 海外 AI 分流，纯域名规则（无 IP 类规则，故不会触发强制 DNS 解析）；由 quantumultX/rule/ProxyAi.list 机械转换而来
+# DOMAIN: 15
+# DOMAIN-SUFFIX: 23
+# DOMAIN-KEYWORD: 4
+# TOTAL: 42
+# > ChatGPT
+DOMAIN-SUFFIX,chatgpt.com
+DOMAIN-SUFFIX,chat.com
+DOMAIN-SUFFIX,livekit.cloud
+DOMAIN-SUFFIX,oaistatic.com
+DOMAIN-SUFFIX,oaiusercontent.com
+DOMAIN-SUFFIX,openai.com
+DOMAIN-SUFFIX,sora.com
+DOMAIN,api.statsig.com
+DOMAIN,api-iam.intercom.io
+DOMAIN,o33249.ingest.sentry.io
+DOMAIN,openaiapi-site.azureedge.net
+DOMAIN-KEYWORD,openaiapi
+DOMAIN-KEYWORD,openaicom
+
+# > Claude
+DOMAIN,claude.ai
+DOMAIN-SUFFIX,anthropic.com
+DOMAIN-SUFFIX,claude.com
+
+# > Microsoft Copilot
+DOMAIN,copilot.microsoft.com
+DOMAIN-SUFFIX,sydney.bing.com
+# > GitHub Copilot
+DOMAIN-SUFFIX,githubcopilot.com
+
+# > Google
+# > > AI Studio
+DOMAIN-SUFFIX,generativeai.google
+DOMAIN-SUFFIX,makersuite.google.com
+DOMAIN,aistudio.google.com
+DOMAIN,alkalicore-pa.clients6.google.com
+DOMAIN,alkalimakersuite-pa.clients6.google.com
+# > > Antigravity
+DOMAIN,antigravity.google
+DOMAIN,antigravity-unleash.goog
+# > > DeepMind
+DOMAIN-SUFFIX,deepmind.com
+DOMAIN-SUFFIX,deepmind.google
+# > > Gemini
+DOMAIN-SUFFIX,proactivebackend-pa.googleapis.com
+DOMAIN-SUFFIX,geller-pa.googleapis.com
+DOMAIN-SUFFIX,generativelanguage.googleapis.com
+DOMAIN,ai.google.dev
+DOMAIN,bard.google.com
+DOMAIN,gemini.google.com
+# > > NotebookLM
+DOMAIN-KEYWORD,notebooklm.google
+# > > Search Labs
+DOMAIN-KEYWORD,labs.google
+
+# > Grok
+DOMAIN-SUFFIX,grok.com
+DOMAIN-SUFFIX,x.ai
+
+# > OpenRouter
+DOMAIN-SUFFIX,openrouter.ai
+
+# > Perplexity
+DOMAIN-SUFFIX,perplexity.ai
+DOMAIN-SUFFIX,pplx.ai
+DOMAIN,pplx-res.cloudinary.com
+
+# === 与 QX 现有分流冲突，刻意不收录（源：Shadowrocket/Ruleset/AI.list）===
+# guzzoni.apple.com / smoot.apple.com / gspe1-ssl.ls.apple.com：
+#   QX siriAi.list 已按 Siri 语音(direct) 与 Apple 智能(proxy) 分开处理，此处收录会抢在前命中
+# apple-relay.apple.com / apple-relay.cloudflare.com / apple-relay.fastly-edge.com / cp4.cloudflare.com：
+#   同上，属 Apple 智能中继，归 siriAi.list 管辖
+# apps.mzstatic.com：属 App Store 元数据，归 Apple.list -> 苹果服务
+# www.bing.com：是 QX 的 network_check_url，走 AI 组会污染连通性测试
